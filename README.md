@@ -31,7 +31,7 @@ Dự án thiết kế, tính toán, mô phỏng và thi công thực tế **bộ
 ## 🔌 Sơ đồ nguyên lý (Schematic)
 
 <p align="center">
-  <img src="./SEPIC_Schematic_Dark.svg" width="100%" alt="Sơ đồ nguyên lý mạch SEPIC DC-DC Buck-Boost UC3843N"/>
+  <img src="./SEPIC_Schematic_Dark.png" width="100%" alt="Sơ đồ nguyên lý mạch SEPIC DC-DC Buck-Boost UC3843N"/>
 </p>
 
 > *Sơ đồ nguyên lý được phân khối rõ ràng: Khối lọc nguồn vào (cầu chì 5 A), Khối công suất SEPIC (`L1`, `L2`, `Q1 IRF3710`, `C8`, `D1 MBR20100CT`), Khối điều khiển PWM `UC3843N` (kèm mạch bù dốc `Q2 2N3904`), và Khối hồi tiếp áp `RV1` + giới hạn dòng `LM358 (U2:A)`.*
