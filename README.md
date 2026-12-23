@@ -70,23 +70,6 @@ Dự án thiết kế, tính toán, mô phỏng và thi công thực tế **bộ
 
 ---
 
-## 🧪 Kết quả đo đạc thực nghiệm
-
-Thử nghiệm trên mạch PCB thực tế với nguồn cấp `Vin = 12.0 V DC` và tải công suất `R15 = 10 Ω (≥ 50 W)`, đo kiểm bằng **VOM** và **Oscilloscope**:
-
-| Vị trí biến trở `RV1` | `Vset` không tải | `SW1` Đóng (Giới hạn 1 A – LED D7 SÁNG) | `SW1` Hở (Giới hạn 2 A – LED D7 TẮT) |
-| :---: | :---: | :--- | :--- |
-| **0%** | `25.3 V` | **CC:** `Iout = 0.99 A`, `Vout = 9.9 V` | **CC:** `Iout = 2.04 A`, `Vout = 20.4 V` |
-| **5%** | `17.7 V` | **CC:** `Iout = 0.99 A`, `Vout = 9.9 V` | **CV:** `Iout = 1.77 A`, `Vout = 17.7 V` |
-| **14%** | `12.0 V` | **CC:** `Iout = 0.99 A`, `Vout = 9.9 V` | **CV:** `Iout = 1.20 A`, `Vout = 12.0 V` |
-| **30%** | `8.2 V` | **CV:** `Iout = 0.82 A`, `Vout = 8.2 V` | **CV:** `Iout = 0.82 A`, `Vout = 8.2 V` |
-| **50%** | `6.3 V` | **CV:** `Iout = 0.63 A`, `Vout = 6.3 V` | **CV:** `Iout = 0.63 A`, `Vout = 6.3 V` |
-| **100%** | `4.6 V` | **CV:** `Iout = 0.46 A`, `Vout = 4.6 V` | **CV:** `Iout = 0.46 A`, `Vout = 4.6 V` |
-
-- **Đo thực tế trên đồng hồ LED 7 đoạn:** Chế độ hạ áp (Buck) đạt **`4.65 V`**; chế độ tăng áp (Boost) đạt **`23.6 V`** ổn định, không quá nhiệt bất thường.
-
----
-
 ## 🛠️ Lưu ý thiết kế PCB & Kiểm thử an toàn
 
 1. **Tối ưu vòng dòng cao tần (High-di/dt Loop):** Đường mạch qua `C1 – L1 – Q1 – C8 – D1 – C6/C7` đi ngắn và bản đồng rộng (`≥ 2.5 mm`) để giảm điện cảm ký sinh và EMI.
