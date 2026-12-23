@@ -31,8 +31,25 @@ Dự án thiết kế, tính toán, mô phỏng và thi công thực tế **bộ
 ## 🔌 Sơ đồ nguyên lý (Schematic)
 
 <p align="center">
-  <img src="./SEPIC_Schematic_Dark.svg" width="100%" alt="Sơ đồ nguyên lý mạch SEPIC DC-DC Buck-Boost UC3843N"/>
+  <img src="./SEPIC_Schematic_Dark.jpg" width="100%" alt="Sơ đồ nguyên lý mạch SEPIC DC-DC Buck-Boost UC3843N"/>
 </p>
+
+---
+
+## 🖼️ Mạch in (PCB) & Sản phẩm thực tế
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <b>Thiết kế mạch in PCB (Altium Designer)</b><br/><br/>
+      <img src="./PCB.jpg" width="100%" alt="Thiết kế PCB mạch SEPIC UC3843N"/>
+    </td>
+    <td width="50%" align="center">
+      <b>Mạch thi công &amp; đo kiểm thực tế</b><br/><br/>
+      <img src="./ẢNH.jpg" width="100%" alt="Mạch SEPIC UC3843N thực tế"/>
+    </td>
+  </tr>
+</table>
 
 > *Sơ đồ nguyên lý được phân khối rõ ràng: Khối lọc nguồn vào (cầu chì 5 A), Khối công suất SEPIC (`L1`, `L2`, `Q1 IRF3710`, `C8`, `D1 MBR20100CT`), Khối điều khiển PWM `UC3843N` (kèm mạch bù dốc `Q2 2N3904`), và Khối hồi tiếp áp `RV1` + giới hạn dòng `LM358 (U2:A)`.*
 
@@ -82,15 +99,11 @@ Thử nghiệm trên mạch PCB thực tế với nguồn cấp `Vin = 12.0 V DC
 ## 📁 Cấu trúc thư mục dự án
 
 ```text
-├── SEPIC_Schematic_Dark.svg              # Sơ đồ nguyên lý trực quan (hiển thị trên GitHub)
-├── buck_boost.pdsprj                     # File mô phỏng mạch trên Proteus
-├── MACH_BOOST_BUCK/                      # Project thiết kế Schematic & PCB (Altium Designer)
-│   ├── boot_buck.SchDoc                  # Sơ đồ nguyên lý Altium
-│   ├── SEPIC Buck-Boost.PcbDoc           # Mạch in PCB Altium
-│   ├── sdnl.pdf / BOOST_BUCK.pdf         # Bản vẽ xuất PDF
-│   └── Danh_Sach_Linh_Kien_...docx       # Bảng thống kê linh kiện (BOM)
-└── BÁOC AO/
-    └── HOANG.pdf                         # Báo cáo tính toán, mô phỏng & thực nghiệm chi tiết
+├── SEPIC_Schematic_Dark.jpg    # Sơ đồ nguyên lý trực quan
+├── PCB.jpg                     # Hình ảnh thiết kế mạch in PCB
+├── ẢNH.jpg                     # Hình ảnh mạch thi công thực tế
+├── MO_PHONG.pdsprj             # File mô phỏng mạch trên Proteus
+└── sdnl.pdf                    # Bản vẽ sơ đồ nguyên lý (PDF)
 ```
 
 ---
